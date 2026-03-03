@@ -1,0 +1,267 @@
+<!doctypehtml>
+    <html lang="ar">
+    <meta charset="UTF-8">
+    <title data-network-name>شبكة {{network-name}} اللاسلكيه</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#8277d1">
+    <link rel="shortcut icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="css/fontello.min.css">
+    <link rel="stylesheet" href="css/style.min.css">
+
+    <body translate="no">
+        <div class="container">
+            <div class="error-container">
+                <div class="error">
+                    <div class="fade-in">
+                        <p>حصل خطا!!
+                        <p id="error">
+                    </div>
+                </div>
+            </div>
+            <div class="screen">
+                <div class="screen-content">
+                    <div class="login" id="login" style="visibility: hidden">
+                        <div class="top-icons">
+                            <button parent-id="contact" class="icon-btn location-btn"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                                </svg></button>
+                            <a href="https://wa.me/967772063202" class="icon-btn whatsapp-btn" target="_blank"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12c0 1.74.45 3.38 1.25 4.8L2 22l5.35-1.21C8.74 21.57 10.33 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm3.87 14.18c-.16.45-.94.85-1.32.9-.38.05-1.03.18-3.32-.77-2.75-1.14-4.52-4.01-4.66-4.19-.13-.19-1.11-1.48-1.11-2.83 0-1.34.69-2.01.94-2.27.23-.25.54-.31.73-.31.18 0 .37 0 .52.01.17.01.4-.06.63.48.23.55.79 1.94.86 2.08.07.14.11.31.02.5-.1.19-.15.31-.29.48-.15.16-.31.36-.44.48-.15.15-.31.31-.14.61.16.29.74 1.23 1.59 1.99.98.88 1.9 1.15 2.19 1.28.29.13.46.11.63-.08.17-.19.74-.86.94-1.15.19-.29.38-.24.64-.15.26.1 1.67.79 1.96.93.29.14.48.2.55.32.07.11.07.65-.09 1.1z" />
+                                </svg></a>
+                            <button parent-id="price" data-price-button class="icon-btn dollar-btn">$</button>
+                        </div>
+
+                        <div class="date-capsule" data-show-date-field>
+                            <span hot-date></span> | <span hot-time></span>
+                        </div>
+
+                        <div class="main-card">
+                            <h2 class="red-title">شبكة ستار نت اللاسلكية</h2>
+                            <h3 class="red-subtitle">Star Net</h3>
+                        </div>
+
+                        <div class="capsule" data-news-line>{{news-line}}</div>
+
+                        <div class="speed-title">أختر السرعة التي تناسبك</div>
+
+                        <form class="login-form-new" name="login">
+                            <div class="select-wrapper">
+                                <select class="speed-select" id="speedSelect">
+                                    <option value="" disabled selected>اضغط هنا - لتبديل السرعه</option>
+                                    <option value="1M">1 ميجا</option>
+                                    <option value="2M">2 ميجا</option>
+                                    <option value="4M">4 ميجا</option>
+                                    <option value="Unlimited">باقة مفتوحة</option>
+                                </select>
+                            </div>
+
+                            <div class="login-field">
+                                <input name="username" class="login-input" placeholder="أسم المستخدم" username-field
+                                    improve-input autocomplete="off">
+                            </div>
+
+                            <div class="login-field password-field" style="display:none;">
+                                <input type="hidden" name="password" class="login-input" placeholder="كلمة السر"
+                                    improve-input>
+                            </div>
+
+                            <div class="remember-me">
+                                <label class="switch">
+                                    <input type="checkbox" id="rememberMe" used checked>
+                                    <span class="slider round"></span>
+                                </label>
+                                <span class="remember-text">تذكرني</span>
+                            </div>
+
+                            <button class="app-submit login-submit" parent-id="status" enable-hot-cookie>
+                                <span class="button-text">تسجيل الدخول</span>
+                            </button>
+                        </form>
+
+                        <div class="footer-contact">
+                            للاستفسار تواصل معنا عبر الرقم التالي<br>
+                            <span class="phone-number" data-service-number>{{service-number}}</span>
+                        </div>
+
+                        <div style="display:none">
+                            <button parent-id="loan" data-loan-button>hidden</button>
+                        </div>
+                    </div>
+                    <div class="app" id="price">
+                        <div class="price-div">
+                            <div class="wrapper">
+                                <p class="title">الاسعار
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">الفئة
+                                            <th scope="col">الوقت
+                                            <th scope="col">الرصيد
+                                            <th scope="col">
+                                                الصلاحية
+                                    <tbody id="profiles">
+                                </table>
+                            </div>
+                        </div>
+                        <div class="social-login">
+                            <button class="app-logout button app-submit back">تسجيل الدخول</button>
+                            <h5 class="contact back" data-service-number>خدمة العملاء: {{service-number}}</h5>
+                        </div>
+                    </div>
+                    <div class="app" id="sell-point">
+                        <div class="sell-point-div">
+                            <div class="wrapper">
+                                <p class="title">نقاط البيع
+                                <table>
+                                    <tbody class="sell-point" id="sell-points">
+                                </table>
+                            </div>
+                        </div>
+                        <div class="social-login">
+                            <button class="app-logout button app-submit back">تسجيل الدخول</button>
+                            <h5 class="contact back" data-service-number>خدمة العملاء: {{service-number}}</h5>
+                        </div>
+                    </div>
+                    <div class="app" id="status">
+                        <div class="status-div">
+                            <div class="wrapper">
+                                <p class="title" id="status-title">تم تسجيل دخولك بنجاح!
+                                <table>
+                                    <tr>
+                                        <td>عنوان الشبكة
+                                        <td id="ip">
+                                    <tr>
+                                        <td>التنزيل
+                                        <td id="bytes_in">
+                                    <tr>
+                                        <td>الرفع
+                                        <td id="bytes_out">
+                                    <tr remain_bytes_total>
+                                        <td>التحميل المتبقي
+                                        <td id="remain_bytes_total">
+                                    <tr>
+                                        <td>الوقت المستهلك
+                                        <td id="uptime">
+                                    <tr session_time_left>
+                                        <td>الوقت المتبقي
+                                        <td id="session_time_left">
+                                </table>
+                            </div>
+                            <button type="button" class="button app-submit extra-submit"
+                                data-esterahah>الاستراحة</button>
+                            <button type="button" class="button app-submit extra-submit" data-mobasher>البث
+                                المباشر</button>
+                        </div>
+                        <button class="button app-submit sell-point-icon app-store" parent-id="app-store"
+                            data-app-store-status-button>متجر البرامج</button>
+                        <div class="social-login">
+                            <button class="app-logout button app-submit back" erase-cookie clear-hot-cookie>تسجيل
+                                الخروج</button>
+                            <button class="app-logout button app-submit sell-point-icon cut-connection">قطع
+                                الاتصال</button>
+                            <h5 class="contact" data-service-number>
+                                للتواصل واتساب: <a href="https://wa.me/967{{service-number-first}}">اضغط هنا</a>
+                            </h5>
+                        </div>
+                    </div>
+                    <div class="app" id="block">
+                        <div class="status-div">
+                            <div class="wrapper">
+                                <p class="title">انت محظور
+                                <div style="padding: 25px">
+                                    <p class="contact-text">لقد تم حظرك بسبب محاولات تسجيل الدخول الكثيرة الخاطئة
+                                    <div class="app-user">
+                                        <span>بقي على فك الحظر: </span>
+                                        <span count-down-span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-login">
+                            <h5 class="contact back" data-service-number>خدمة العملاء: {{service-number}}</h5>
+                        </div>
+                    </div>
+                    <div class="app" id="app-store">
+                        <div class="sell-point-div">
+                            <div class="wrapper" id="grid"></div>
+                        </div>
+                        <div class="social-login">
+                            <button class="app-logout button app-submit back">الصفحة السابقة</button>
+                            <h5 class="contact back" data-service-number>خدمة العملاء: {{service-number}}</h5>
+                        </div>
+                    </div>
+                    <div class="app" id="loan">
+                        <div class="sell-point-div">
+                            <div class="wrapper">
+                                <p class="title">شرح الخدمات
+                                <div id="loan-explain">
+                                    <p class="contact-text">خدمة سلفني هي خدمة تتيح لك اخذ سلفة في حالة كنت في حاجة الى
+                                        الانترنت وسدادها في وقت اخر
+                                    <p class="contact-text">خدمة سهر هي خدمة تعطيك رصيد اضافي 20% عند تعبئة كرت جديد
+                                        مابين الساعة 1 والساعة 6 صباحا
+                                    <p class="contact-text">عرض الجمعة هي خدمة تعطيك رصيد اضافي 30% عند تعبئة كرت جديد
+                                        طوال يوم الجمعة
+                                    <p class="contact-text">اجمع واربح هي خدمة تعطيك كرت مجاني تلقائيا عند اكمال استخدام
+                                        10 كروت من فئة محددة خلال مدة اقصاها 30 يوم
+                                </div>
+                                <button type="button" class="button app-submit extra-submit" id="loan-button">
+                                    <span class="button-text">اضغط للحصول على سلفة</span>
+                                    <i class="button-icon fas icon-left-open"></i>
+                                </button>
+                            </div>
+                            <div></div>
+                        </div>
+                        <div class="social-login">
+                            <button class="app-logout button app-submit back">الصفحة السابقة</button>
+                            <h5 class="contact back" data-service-number>خدمة العملاء: {{service-number}}</h5>
+                        </div>
+                    </div>
+                    <!-- Contact App Info -->
+                    <div class="app" id="contact">
+                        <div class="sell-point-div">
+                            <div class="wrapper"
+                                style="background:#a67b45; color:#0a1c3a; border-radius:15px; padding:20px; font-weight:bold; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+                                <div
+                                    style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.4); padding-bottom:15px; margin-bottom:15px;">
+                                    <span style="font-size:22px; font-weight:800;">أتصل بنا:</span>
+                                    <div
+                                        style="background:#131c38; width:45px; height:45px; border-radius:50%; display:flex; justify-content:center; align-items:center; color:#fff; box-shadow: 0 2px 5px rgba(0,0,0,0.3);">
+                                        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                                            <path
+                                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <p style="margin:15px 0; font-size:19px; text-align:center;">ادارة : <span
+                                        data-service-number>{{service-number}}</span></p>
+                                <div style="border-bottom:1px solid rgba(255,255,255,0.4); margin-bottom:15px;"></div>
+                                <p style="margin:15px 0; font-size:19px; text-align:center; line-height:1.4;">برمجة مكتب
+                                    روتر سوفت- المهندس<br>محمد الاسد-
+                                </p>
+                                <div style="border-bottom:1px solid rgba(255,255,255,0.4);"></div>
+                            </div>
+                        </div>
+                        <div class="social-login">
+                            <button class="app-logout button app-submit back"
+                                style="background:#fff;color:#a0723a;width:100%;max-width:300px;margin:20px auto;">رجوع</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="screen-background">
+                    <span class="screen-background-shape screen-background-shape4"></span>
+                    <span class="screen-background-shape screen-background-shape3"></span>
+                    <span class="screen-background-shape screen-background-shape2"></span>
+                    <span class="screen-background-shape screen-background-shape1"></span>
+                </div>
+            </div>
+        </div>
+        <script src="js/init.min.js"></script>
+        <script src="js/main.min.js"></script>
+        <script src="js/hotInImprover.min.js"></script>
+        <script src="js/hotCookie.min.js"></script>
+        <script src="js/hotOptions.min.js"></script>
+        <script src="js/hotBlocker.min.js"></script>
+        <script src="js/loan.min.js"></script>
